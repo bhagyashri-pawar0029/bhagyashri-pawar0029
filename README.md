@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Bhagyashri Pawar 👋
 
-<!--
-**bhagyashri-pawar0029/bhagyashri-pawar0029** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Agribusiness Management Student | Aspiring Business & Supply Chain Analyst
 
-Here are some ideas to get you started:
+I'm a B.Voc Agribusiness Management student interested in using data analytics and AI to solve real-world business and supply chain challenges, particularly in agriculture, horticulture and export operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+
+- Microsoft Excel
+- Power BI
+- Data Cleaning and Data Analysis
+- AI-assisted workflows using Claude
+- GitHub
+
+### 📊 Featured Project
+
+Six dashboards that connect agri exports and supply chain decisions.
+
+**Portfolio link:** [https://bhagyashri-pawar0029.github.io/](https://bhagyashri-pawar0029.github.io/)
+
+
+
+### 🎓 Certification
+
+- AI Fluency – Anthropic Claude Academy
+
+### 🎯 Career Interests
+
+- Business Analytics
+- Supply Chain Analytics
+- Agritech
+- Horticulture Exports
+- Data-Driven Decision Making
+
+### 🤝 Connect With Me
+
+- www\.linkedin.com/in/bhagyashrispawar
+
+
