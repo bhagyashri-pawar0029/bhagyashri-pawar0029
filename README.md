@@ -1,11 +1,5 @@
 # Hi, I'm Bhagyashri Pawar 👋
 
-<p align="center">
-  <img src="./bhagyashri_github_animated_banner.gif" width="100%" alt="Bhagyashri Pawar - Agribusiness and Data Analytics"/>
-</p>
-
-# Hi, I'm Bhagyashri Pawar 👋
-
 ### Agribusiness Management Student | Aspiring Business & Supply Chain Analyst
 
 ### Agribusiness Management Student | Aspiring Business & Supply Chain Analyst
