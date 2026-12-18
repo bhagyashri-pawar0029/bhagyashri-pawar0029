@@ -17,9 +17,6 @@ I'm a B.Voc Agribusiness Management student interested in using data analytics a
 
 Six dashboards that connect agricultural exports and supply chain decisions.
 
-- Export Delay & Wastage Loss Dashboard
-- Supply Chain Analytics
-- Wastage Management Dashboard
 
 **Portfolio:** https://github.com/bhagyashri-pawar0029/bhagyashri-pawar0029.github.io/
 
