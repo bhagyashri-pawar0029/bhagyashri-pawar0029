@@ -23,7 +23,7 @@ Six dashboards that connect agricultural exports and supply chain decisions.
 
 **Portfolio:** https://github.com/bhagyashri-pawar0029/bhagyashri-pawar0029.github.io/
 
-**GitHub Projects:** https://github.com/bhagyashri-pawar0029/export-dashboard
+
 
 ### 🎓 Certifications
 - AI Fluency – Anthropic Claude Academy
