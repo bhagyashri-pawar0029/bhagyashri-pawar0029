@@ -2,8 +2,6 @@
 
 ### Agribusiness Management Student | Aspiring Business & Supply Chain Analyst
 
-### Agribusiness Management Student | Aspiring Business & Supply Chain Analyst
-
 I'm a B.Voc Agribusiness Management student interested in using data analytics and AI to solve real-world business and supply chain challenges, particularly in agriculture, horticulture and export operations.
 
 ### 💻 Technical Skills
