@@ -21,7 +21,7 @@ Six dashboards that connect agricultural exports and supply chain decisions.
 - Supply Chain Analytics
 - Wastage Management Dashboard
 
-**Portfolio:** https://bhagyashri-pawar0029.github.io/
+**Portfolio:** https://github.com/bhagyashri-pawar0029/bhagyashri-pawar0029.github.io/
 
 **GitHub Projects:** https://github.com/bhagyashri-pawar0029/export-dashboard
 
